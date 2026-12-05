@@ -1,12 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>La Manche Defense: Defence Parts Supply and Tool Kit Assembly, Texas</title>
-<meta name="description" content="La Manche Defense Supply LLC: defence parts supply and tool kit assembly from Texas. Tool kit integration, small arms parts supply and build-to-print through qualified US partner shops." />
+<title>La Manche Defense Supply | Defense Parts and Tool Kit Assembly, Texas</title>
+<meta name="description" content="Tool kit assembly, small arms parts supply and build-to-print through US partner shops, for federal and prime contractor buyers. Texas." />
+<link rel="canonical" href="https://lamanchedefense.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="La Manche Defense Supply" />
+<meta property="og:title" content="La Manche Defense Supply | Defense Parts and Tool Kit Assembly, Texas" />
+<meta property="og:description" content="Tool kit assembly, small arms parts supply and build-to-print through US partner shops, for federal and prime contractor buyers. Texas." />
+<meta property="og:url" content="https://lamanchedefense.com/" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "La Manche Defense Supply LLC",
+  "url": "https://lamanchedefense.com/",
+  "email": "quotes@lamanchedefense.com",
+  "telephone": "+1-630-287-8370",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "TX",
+    "addressCountry": "US"
+  }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -31,6 +52,7 @@
     --card-bg:#ffffff;
     --footer-bg:#0a1729;
     --focus:#7fb0e0;
+    --crimson-text:#a6192e;
   }
   @media (prefers-color-scheme: dark){
     :root{
@@ -43,6 +65,8 @@
       --chip-bg:#16283f;
       --silver-light:#1b3557;
       --focus:#9cc4ee;
+      --steel:#9fb0c4;
+      --crimson-text:#ee93a2;
     }
   }
   *{box-sizing:border-box}
@@ -238,7 +262,7 @@
   .sec-head{max-width:46em; margin-bottom:34px}
   .sec-head .sec-tag{
     font-size:12.5px; font-weight:700; letter-spacing:.2em; text-transform:uppercase;
-    color:var(--crimson); margin:0 0 10px;
+    color:var(--crimson-text); margin:0 0 10px;
   }
   .sec-head h2{
     font-family:"Barlow Condensed", sans-serif;
@@ -258,7 +282,7 @@
   @media (prefers-color-scheme: dark){ .cap-card{border-top-color:var(--silver)} }
   .cap-num{
     font-family:"IBM Plex Mono", monospace; font-size:13px; font-weight:600;
-    color:var(--crimson); letter-spacing:.1em; margin:0 0 10px;
+    color:var(--crimson-text); letter-spacing:.1em; margin:0 0 10px;
   }
   .cap-card h3{
     font-family:"Barlow Condensed", sans-serif; font-size:25px; font-weight:600;
@@ -270,7 +294,7 @@
   @media (prefers-color-scheme: dark){ .cap-card li{color:var(--silver)} }
   .cap-card li::before{content:""; position:absolute; left:0; top:11px; width:7px; height:2px; background:var(--crimson)}
 
-  /* graphic band — replaces photography, graphic-led for launch */
+  /* graphic band: replaces photography, graphic-led for launch */
   .graphic-band{background:var(--navy-deep); border-top:1px solid var(--navy-deep); border-bottom:1px solid var(--navy-deep); color:#fff; overflow:hidden; position:relative}
   .graphic-band .wrap{position:relative; z-index:1}
   .graphic-shield{position:absolute; right:-28px; top:50%; transform:translateY(-50%); opacity:.07; pointer-events:none}
@@ -308,7 +332,8 @@
     color:var(--navy); line-height:1; margin:0 0 8px;
   }
   @media (prefers-color-scheme: dark){ .step .s-num{color:var(--silver)} }
-  .step .s-num span{color:var(--crimson)}
+  .step .s-num{white-space:nowrap}
+  .step .s-num .dot{color:var(--crimson-text)}
   .step h3{font-size:16.5px; font-weight:700; margin:0 0 7px; color:var(--ink); line-height:1.25}
   .step p{margin:0; font-size:14.5px; color:var(--ink-soft)}
   .step p.s-standards{margin-top:10px; font-size:13px; font-style:italic; line-height:1.5; color:var(--steel-dark)}
@@ -337,7 +362,7 @@
     color:var(--navy); margin:0;
   }
   @media (prefers-color-scheme: dark){ .principal-card .p-years{color:#fff} }
-  .principal-card .p-years span{color:var(--crimson)}
+  .principal-card .p-years span{color:var(--crimson-text)}
   .principal-card .p-role{
     font-size:13px; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
     color:var(--steel); margin:10px 0 0;
@@ -401,7 +426,10 @@
   .f-field textarea{resize:vertical; min-height:96px}
   .f-actions{display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:4px}
   .f-note{font-size:13.5px; color:var(--steel); margin:0}
-  .form-status{font-size:14.5px; font-weight:600; color:var(--crimson); margin:12px 0 0; display:none}
+  .f-alt{margin-top:14px}
+  .f-note a{color:var(--navy); font-weight:600}
+  @media (prefers-color-scheme: dark){ .f-note a{color:#cfe0f2} }
+  .form-status{font-size:14.5px; font-weight:600; color:var(--crimson-text); margin:12px 0 0; display:none}
 
   /* footer */
   footer.site{background:var(--footer-bg); color:#aebbcb; border-top:3px solid var(--crimson)}
@@ -414,12 +442,16 @@
   .footer-col li{margin-bottom:7px; font-size:15px}
   .footer-col a{color:#dbe3ec; text-decoration:none}
   .footer-col a:hover{text-decoration:underline}
-  .mockup-line{
-    margin-top:28px; border-top:1px solid var(--line-dark); padding-top:16px;
+  .footer-bottom{
+    margin-top:20px; border-top:1px solid var(--line-dark); padding-top:16px;
     display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between;
     font-size:13.5px; color:#8496ad;
   }
-  .mockup-line strong{color:#c9d4e2; font-weight:600}
+  .company-data{margin-top:28px; border-top:1px solid var(--line-dark); padding-top:16px}
+  .company-data h3{font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#7e93ad; margin:0 0 10px}
+  .company-data ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:6px 32px; font-size:14.5px}
+  .company-data .cd-label{color:#aebbcb; margin-right:6px}
+  .company-data .mono{color:#dbe3ec; font-size:13.5px}
 </style>
 </head>
 <body>
@@ -471,9 +503,9 @@
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <p class="hero-kicker">Defence parts supply · Tool kit assembly · Texas</p>
-          <h1>Defence parts and tool kits, supplied <span class="accent">to the drawing</span> and delivered as promised.</h1>
-          <p class="hero-lede">La Manche Defense sources, inspects and assembles defence parts and tool kits for US government and prime contractor requirements, controlling drawings, inspection, packaging and delivery on every order.</p>
+          <p class="hero-kicker">Defense parts supply · Tool kit assembly · Texas</p>
+          <h1>Defense parts and tool kits, supplied <span class="accent">to the drawing</span> and delivered as promised.</h1>
+          <p class="hero-lede">La Manche Defense sources, inspects and assembles defense parts and tool kits for US government and prime contractor requirements, controlling drawings, inspection, packaging and delivery on every order.</p>
           <div class="hero-ctas">
             <a class="btn btn-crimson" href="#rfq">Request a Quote</a>
             <a class="btn btn-outline" href="#capabilities">View Capabilities</a>
@@ -486,7 +518,7 @@
             <li>Tool kits integrated and assembled to a defined contents list</li>
             <li>Small arms parts sourced under domestic content rules</li>
             <li>Build-to-print fabrication through trusted US partner shops</li>
-            <li>Inspection, records, packing and labelling held in-house</li>
+            <li>Inspection, records, packing and labeling held in-house</li>
             <li>Built on 14 years of oil and gas expertise in mechanical engineering, fabrication, procurement, logistics and project management</li>
           </ul>
         </aside>
@@ -531,7 +563,7 @@
         <article class="cap-card">
           <p class="cap-num">03</p>
           <h3>Fabrication through trusted partners</h3>
-          <p>Fabrication is provided to AS9100 or ISO 9001 quality standards through trusted, certified US partner shops. Build-to-print work is delivered by vetted partners selected on current Joint Certification Program certification (DD Form 2345) for controlled technical data, and CNC milling and turning, welding and CMM inspection capability.</p>
+          <p>Fabrication is provided to AS9100 or ISO 9001 quality standards through trusted, certified US partner shops. Build-to-print work is delivered by vetted partners selected for CNC milling and turning, welding and CMM inspection capability. Export-controlled technical data is handled only by partners with current Joint Certification Program (JCP) certification (DD Form 2345).</p>
           <p>La Manche Defense controls the drawing package, inspection, packaging and delivery, and answers for the finished part.</p>
           <ul>
             <li>Trusted, qualified US partner shops</li>
@@ -542,7 +574,7 @@
         <article class="cap-card">
           <p class="cap-num">04</p>
           <h3>Texas and domestic supply</h3>
-          <p>Tools, hardware, fasteners and parts for domestic buyers, not only defense customers: Texas state agencies, counties, cities and school districts, and US industrial and commercial buyers, on term contracts and spot buys, with the same traceability standard we apply to federal work.</p>
+          <p>Tools, hardware, fasteners and parts for domestic buyers, not only defense customers: Texas state agencies, counties, cities and school districts, and US industrial and commercial buyers, on term contracts and spot buys, with the same traceability standard required for federal work.</p>
           <ul>
             <li>Texas state and local buyers</li>
             <li>US industrial and commercial buyers</li>
@@ -590,7 +622,7 @@
             <svg class="g-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="8" y="26" width="32" height="12" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="14" width="22" height="12" stroke="currentColor" stroke-width="1.4"/><line x1="8" y1="32" x2="40" y2="32" stroke="currentColor" stroke-width="1.1"/><line x1="6" y1="41" x2="42" y2="41" stroke="#a6192e" stroke-width="2.2"/></svg>
           </div>
           <h4>Packing &amp; dispatch</h4>
-          <p>Packed and labelled to MIL-STD-129 for receipt as expected.</p>
+          <p>Packed and labeled to MIL-STD-129 for receipt as expected.</p>
           <p class="mono">MIL-STD-129 · FOB DEST.</p>
         </article>
         <article class="g-tile">
@@ -625,33 +657,33 @@
       </div>
       <div class="steps">
         <div class="step">
-          <p class="s-num">1<span>.</span></p>
+          <p class="s-num"><span class="n">1</span><span class="dot">.</span></p>
           <h3>Source verification</h3>
           <p>Supplier, part number, drawing revision and domestic content requirements confirmed before anything is ordered.</p>
           <p class="s-standards">Standards: DLAD Procurement Note C03 (traceability); DFARS 252.225-7001, and 252.225-7015 for hand and measuring tools.</p>
         </div>
         <div class="step">
-          <p class="s-num">2<span>.</span></p>
+          <p class="s-num"><span class="n">2</span><span class="dot">.</span></p>
           <h3>Receiving inspection</h3>
           <p>Incoming material checked against the purchase order and drawing, with nonconforming items held apart.</p>
           <p class="s-standards">Standards: FAR 52.246-2; sampling per ANSI/ASQ Z1.4.</p>
         </div>
         <div class="step">
-          <p class="s-num">3<span>.</span></p>
+          <p class="s-num"><span class="n">3</span><span class="dot">.</span></p>
           <h3>Assembly to drawing</h3>
           <p>Kits and assemblies built to the drawing and contents list, with each item accounted for as it goes in.</p>
           <p class="s-standards">Standards: drawing and TDP at the revision ordered; ASME Y14.5.</p>
         </div>
         <div class="step">
-          <p class="s-num">4<span>.</span></p>
+          <p class="s-num"><span class="n">4</span><span class="dot">.</span></p>
           <h3>Final inspection and records</h3>
           <p>Dimensional and visual checks completed, and the inspection and source records filed against the order.</p>
           <p class="s-standards">Standards: FAR 4.703 record retention; calibration traceable to ISO/IEC 17025.</p>
         </div>
         <div class="step">
-          <p class="s-num">5<span>.</span></p>
-          <h3>Packing and labelling</h3>
-          <p>Packed and labelled to MIL-STD-129, so the shipment arrives identified the way the receiving activity expects.</p>
+          <p class="s-num"><span class="n">5</span><span class="dot">.</span></p>
+          <h3>Packing and labeling</h3>
+          <p>Packed and labeled to MIL-STD-129, so the shipment arrives identified the way the receiving activity expects.</p>
           <p class="s-standards">Standards: MIL-STD-2073 (packing); MIL-STD-129 (marking).</p>
         </div>
       </div>
@@ -664,7 +696,7 @@
       <div class="sec-head">
         <p class="sec-tag">For prime contractors</p>
         <h2>Easy to buy from, straightforward to flow down</h2>
-        <p>La Manche Defense is set up to quote quickly, invoice the way the government pays, and deliver to destination with the paperwork in order.</p>
+        <p>La Manche Defense is set up to quote quickly, deliver to destination with the paperwork in order, and invoice through Wide Area WorkFlow once federal registration completes.</p>
       </div>
       <div class="prime-grid">
         <div class="prime-cell">
@@ -673,11 +705,11 @@
         </div>
         <div class="prime-cell">
           <h3>WAWF invoicing</h3>
-          <p>Invoices submitted through Wide Area WorkFlow, matched to the order and the shipment.</p>
+          <p>Set up to invoice through Wide Area WorkFlow (WAWF) once federal registration completes.</p>
         </div>
         <div class="prime-cell">
-          <h3>MIL-STD-129 labelling</h3>
-          <p>Shipments labelled to MIL-STD-129, with identification and barcoding as the order requires.</p>
+          <h3>MIL-STD-129 labeling</h3>
+          <p>Shipments labeled to MIL-STD-129, with identification and barcoding as the order requires.</p>
         </div>
         <div class="prime-cell">
           <h3>FOB destination</h3>
@@ -696,9 +728,9 @@
           <p class="p-role">Mechanical engineering · Fabrication · Procurement · Logistics · Project management</p>
         </div>
         <div class="principal-copy">
-          <p class="sec-tag" style="font-size:12.5px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--crimson); margin:0 0 10px;">Background</p>
+          <p class="sec-tag" style="font-size:12.5px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--crimson-text); margin:0 0 10px;">Background</p>
           <h2>Experience that covers the whole job, from drawing to delivery</h2>
-          <p><strong>14 years of oil and gas expertise across mechanical engineering, fabrication, procurement, logistics and project management, including contractor management and inspection-led work.</strong></p>
+          <p><strong>Oil and gas expertise across mechanical engineering, fabrication, procurement, logistics and project management, including contractor management and inspection-led work.</strong></p>
           <p>It shapes how we work in practice. We read drawings and specifications with an engineer&rsquo;s eye, plan fabrication with the shop floor in mind, procure and move parts with supplier and delivery control, and run every order as a project: scope confirmed, inspection documented and delivery tracked through to receipt.</p>
           <p>When you deal with La Manche Defense, you deal directly with us. Technical questions get a direct answer, and commitments on price and delivery are ours to stand behind.</p>
           <div class="heritage-facts">
@@ -730,14 +762,14 @@
           </svg>
         </div>
         <div class="heritage-copy">
-          <p class="sec-tag" style="font-size:12.5px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--crimson); margin:0 0 10px;">The name</p>
+          <p class="sec-tag" style="font-size:12.5px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--crimson-text); margin:0 0 10px;">The name</p>
           <h2>Close enough to be brushed by the king's sleeve</h2>
           <p>The name was chosen from our own Scots and French ancestry, and from the one story in that shared history that carries both halves of it at once: Scots trusted at the heart of France.</p>
           <p>La Manche is named for the Gardes de la Manche, the inner guard of the kings of France. From the Scottish Company of the royal bodyguard, the twenty-four oldest men were set apart as the Guards of the Sleeve. Their post was at the king's side, close enough to be brushed by his sleeve: in the hall, on campaign, and at his door through the night. Their captain was styled the First Man-at-arms of France.</p>
           <p>They were defenders by station, not by occasion. The Scottish Company held its post without interruption for more than 360 years, a record without parallel in Europe, and its guards fell defending their king, at Montlhéry in 1465 and after. They were chosen for loyalty, trusted with defense, and kept for reliability, for four centuries.</p>
           <p>That is the standard this name sets for us. Our work is to stand between our customers and failure: parts supplied to the drawing, kits assembled and inspected as though readiness depended on them, and quotes answered and deliveries made when promised. Loyalty, defense, reliability. It was a job description four centuries before it was ours.</p>
           <div class="heritage-facts values">
-            <div class="h-fact"><div class="hf-big">Defence</div><div class="hf-small">Defenders by station, not by occasion. We stand between our customers and failure.</div></div>
+            <div class="h-fact"><div class="hf-big">Defense</div><div class="hf-small">Defenders by station, not by occasion. We stand between our customers and failure.</div></div>
             <div class="h-fact"><div class="hf-big">Commitment</div><div class="hf-small">A post held without interruption for more than 360 years. Quotes answered and deliveries made when promised.</div></div>
             <div class="h-fact"><div class="hf-big">Reliability</div><div class="hf-small">Chosen for loyalty and kept for reliability, for four centuries. The record behind every delivery can be produced.</div></div>
             <div class="h-fact"><div class="hf-big">Steadfast</div><div class="hf-small">They fell defending their king and did not leave the post. We do not walk away when an order gets hard.</div></div>
@@ -810,6 +842,7 @@
             <button class="btn btn-navy" type="submit">Compose RFQ Email</button>
             <p class="f-note">Opens your mail program with the RFQ drafted to quotes@lamanchedefense.com. Nothing is sent until you send it.</p>
           </div>
+          <p class="f-note f-alt">Prefer email? Send drawings directly to <a href="mailto:quotes@lamanchedefense.com">quotes@lamanchedefense.com</a>.</p>
           <p class="form-status" id="formStatus" role="alert"></p>
         </form>
       </div>
@@ -827,7 +860,7 @@
           <span class="wm-main">LA MANCHE</span>
           <span class="wm-sub" style="color:#8496ad;">DEFENSE</span>
         </span>
-        <p>Defence parts supply and tool kit assembly. Legal name: La Manche Defense Supply LLC, Texas.</p>
+        <p>Defense parts supply and tool kit assembly. Legal name: La Manche Defense Supply LLC, Texas.</p>
       </div>
       <div class="footer-col">
         <h3>Site</h3>
@@ -848,9 +881,16 @@
         </ul>
       </div>
     </div>
-    <div class="mockup-line">
-      <span><strong>Website mockup:</strong> design preview, not a live site.</span>
-      <span>© 2026 La Manche Defense Supply LLC</span>
+    <div class="company-data" aria-labelledby="companyDataHead">
+      <h3 id="companyDataHead">Company data</h3>
+      <ul>
+        <!-- TODO: add "UEI: <value>" and "CAGE: <value>" lines here once issued. Hidden while pending, per brief. -->
+        <li><span class="cd-label">Primary NAICS</span> <span class="mono">423710</span></li>
+        <li><span class="cd-label">Additional NAICS</span> <span class="mono">332994, 332710, 332722, 332510</span></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 La Manche Defense Supply LLC</span>
     </div>
   </div>
 </footer>
@@ -891,7 +931,7 @@
       }
       status.style.display = 'none';
 
-      var subject = 'RFQ' + (sol ? ' ' + sol : '') + (part ? ': ' + part : ': parts / kit enquiry');
+      var subject = 'RFQ' + (sol ? ' ' + sol : '') + (part ? ': ' + part : ': parts / kit inquiry');
       var lines = [
         'RFQ for La Manche Defense',
         '',
